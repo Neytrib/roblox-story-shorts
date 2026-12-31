@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Story Shorts"
+  short_description: "Make narrated 3D shorts with clear visual hooks"
+  default_prompt: "Use $roblox-story-shorts to make one new vertical 3D comedy with an instantly clear hook, narration, music, a cover and English captions."
